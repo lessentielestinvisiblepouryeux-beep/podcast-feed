@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>非協調的トーク ～三人寄ったらまとまらない～</title>
+<title>非協調的トーク ～それほんと？から始まる思考の寄り道～</title>
 <link>https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/</link>
 <atom:link href="https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <language>ja</language>
-<description>職場の「なんかおかしい」を、古典と科学と与太話でほどく雑談番組。産業医2人と元経営者が、結論を急がずに話します。</description>
+<description>産業医2人と元会社役員が、当たり前に「なぜ」を重ねて本質に迫ります。正解は出ません。でも、別の解が浮かぶかも。</description>
 <itunes:author>非協調的トーク</itunes:author>
-<itunes:image href="https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/cover.jpg"/>
+<itunes:image href="https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/cover-2.jpg"/>
 <itunes:category text="Society &amp; Culture"/>
 <itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit>

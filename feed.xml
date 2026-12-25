@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>非協調的トーク ～三人寄ったらまとまらない～</title>
+<link>https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/</link>
+<atom:link href="https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
+<language>ja</language>
+<description>職場の「なんかおかしい」を、古典と科学と与太話でほどく雑談番組。産業医2人と元経営者が、結論を急がずに話します。</description>
+<itunes:author>非協調的トーク</itunes:author>
+<itunes:image href="https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/cover.jpg"/>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Business"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<itunes:block>Yes</itunes:block>
+<item>
+<title>第0回 なぜ人は声を上げないのか</title>
+<description>『論語と算盤』はなぜ今も読まれるのか、から始まった雑談は、職場で声を上げられない理由、誰も得をしない謎ルール、「何を言ったか」より「誰が言ったか」で決まる会議、そして小田原のタクシーへ。結論は出ません。番組の試聴版です。人名などには音をかぶせています。話の内容は出演者の記憶と個人の意見によるものです。
+
+00:00 冒頭の予告
+00:21 1. 『論語と算盤』は、なぜ今も読まれるのか
+04:36 2. なぜ人は声を上げないのか
+13:16 3. 「どうでもいい」謎ルール
+19:50 4. 職場の中心にいる、困った人
+22:09 5. 「何を言ったか」より「誰が言ったか」
+26:56 6. 強みが足かせになるとき
+29:38 7. どうでもいいことを、放っておけない
+34:20 8. 小田原のタクシー
+37:00 9. 商売のことも勉強しなさい
+38:21 エンディング</description>
+<enclosure url="https://lessentielestinvisiblepouryeux-beep.github.io/podcast-feed/ep/ep000-r3.mp3" length="18786877" type="audio/mpeg"/>
+<guid isPermaLink="false">hikyochoteki-ep000</guid>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0900</pubDate>
+<itunes:duration>2348</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+</channel>
+</rss>
